@@ -15,7 +15,7 @@ function getPort(value) {
 export async function startServer(env = process.env) {
   const port = getPort(env.PORT);
   await connectToDatabase(env.MONGODB_URI);
-  const server = app.listen(port, "127.0.0.1");
+  const server = app.listen(port, env.HOST ?? "127.0.0.1");
 
   try {
     await new Promise((resolve, reject) => {
