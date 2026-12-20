@@ -76,7 +76,25 @@ The dashboard's **Shortlisted** total represents applications in `Interviewing`.
 
 ## Screenshots
 
-Screenshots are not included yet. After starting the app with a local MongoDB database, capture the dashboard, filtered application list, interview manager, and a narrow/mobile viewport. Use only non-sensitive records in the database, remove company/contact details before sharing, and save images under `docs/screenshots/`. Reference committed images from this README with relative links such as `![Dashboard](docs/screenshots/dashboard.png)`.
+## Screenshots
+
+### Dashboard
+![Dashboard](docs/dashboard-1.png)
+
+### Dashboard Analytics
+![Dashboard Analytics](docs/dashboard-2.png)
+
+### Application List
+![Application List](docs/application-list.png)
+
+### Add Application
+![Add Application](docs/add-application.png)
+
+### Edit Application
+![Edit Application](docs/edit-application.png)
+
+### Interview Schedule
+![Interview Schedule](docs/interview-schedule.png)
 
 ## Code0 AI usage
 
