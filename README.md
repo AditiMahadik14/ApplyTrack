@@ -79,10 +79,10 @@ The dashboard's **Shortlisted** total represents applications in `Interviewing`.
 ## Screenshots
 
 ### Dashboard
-![Dashboard](docs/dashboard-1.png)
+![Dashboard](docs/Dashboard-1.png)
 
 ### Dashboard Analytics
-![Dashboard Analytics](docs/dashboard-2.png)
+![Dashboard Analytics](docs/Dashboard-2.png)
 
 ### Application List
 ![Application List](docs/application-list.png)
